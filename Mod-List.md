@@ -1,57 +1,71 @@
 - [The Official Unofficial Modding Server](https://discord.gg/G4R2vNxqmX) for if you need help installing mods, setting up your mod loader, want help creating a mod, or just want to talk about mods in general.
 
+**Note:** A major update to modding infrastructure has just been released. There are now two versions of the game for modding:
+* A very old version of the game which was the first version to get modding support, doesn't have newer features like the _De Re Metallica_ expansion or [automatic leaderboard submissions](https://github.com/F43nd1r/zachtronics-leaderboard-bot/wiki/How-to-submit-from-within-the-game), but is what most mods are compatible with right now, known as **previous** in Steam's “Game Versions & Betas” menu.
+* The **Community Edition**, which is up to date with the official release of the game and includes advanced features even without mods (e.g. zoom), but doesn't have many mods ported to it yet.
+
 ### Library mods
-- [Brimstone](https://github.com/ErikHaag/Brimstone): An API for Quintessential of common procedures.
+|Name|Description|Compatible with|
+|---|---|---|
+|[Brimstone](https://github.com/ErikHaag/Brimstone)|An API for Quintessential of common procedures.|previous|
 
 ### QoL and Utility mods
-- [Alchemi-Net](https://discord.com/channels/278707932089155584/1238621882652033094/1246243544084119622): Adds a [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser, allowing you to browse [events](https://gopher.floodgap.com/gopher/gw?a=events.critelli.technology) in-game.
-- [CollisionPatch](https://drive.google.com/file/d/1N4bEFI6yK-Q5nA_ahT78Ni2SXo8Sf0zW/view?usp=sharing): Makes the collision the same as newest version of the game. Zip file archived by Haxton, mod made by icwass
-- [FrameratePatch](https://github.com/icwass/FrameratePatch): Improves game performance with code tweaks.
-- [FTSIGCTU](https://github.com/icwass/FTSIGCTU): Adds a number of QOL features, like mirroring parts, a track-editing tool, and more.
-- [Glyph Renderer](https://github.com/ErikHaag/GlyphRenderer): a small mod that draws every registered part type and exports them to a folder.
-- [OMComments](https://github.com/icwass/OMComments): Adds the Comment glyph.
-- [OMG](https://github.com/ColdCalzone/Omg): A Command line utility to make GIFs from solution files.
-- [Zoom Tool](https://github.com/l-Luna/ZoomTool): Allows zooming in and out of the solution editor using ctrl-comma and ctrl-dot.
+|Name|Description|Compatible with|
+|---|---|---|
+|[Alchemi-Net](https://discord.com/channels/278707932089155584/1238621882652033094/1246243544084119622)|Adds a [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser, allowing you to browse [events](https://gopher.floodgap.com/gopher/gw?a=events.critelli.technology) in-game.|previous|
+|[CollisionPatch](https://drive.google.com/file/d/1N4bEFI6yK-Q5nA_ahT78Ni2SXo8Sf0zW/view?usp=sharing)|Makes the collision the same as newest version of the game. Zip file archived by Haxton, mod made by icwass|previous (no longer required on Community Edition)|
+|[FrameratePatch](https://github.com/icwass/FrameratePatch)|Improves game performance with code tweaks.|previous|
+|[FTSIGCTU](https://github.com/icwass/FTSIGCTU)|Adds a number of QOL features, like mirroring parts, a track-editing tool, and more.|previous|
+|[Glyph Renderer](https://github.com/ErikHaag/GlyphRenderer)|a small mod that draws every registered part type and exports them to a folder.|previous|
+|[OMComments](https://github.com/icwass/OMComments)|Adds the Comment glyph.|previous|
+|[OMG](https://github.com/ColdCalzone/Omg)|A Command line utility to make GIFs from solution files.|previous|
+|[Zoom Tool](https://github.com/l-Luna/ZoomTool)|Allows zooming in and out of the solution editor using ctrl-comma and ctrl-dot.|previous (no longer required on Community Edition)|
 
 ### Campaign/Journal Mods
-- [A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age) A campaign for the Neuvolics mod.
-- [A World At War, Prelude Journal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512502104332173493): Page 2 of Wartime Alchemy, a journal meant as a prelude to a bigger project.
-- [Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy) A (short) campaign focused on puzzles with disjoint reagents and products.
-- [Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal): Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.
-- [Exploring Impetal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1532682652786888826): A small journal for impetal
-- [Investigation (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1545560930325106809) A very small journal involving True Animismus and Fluxismus 
-- [Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign): A campaign for the Reductive Metallurgy mod.
-- [The Campain (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512504171931369712): A short joke campaign using vanilla mechanics only. Happy late april fools.
-- [True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign): A campaign for the True Animismus mod.
+|Name|Description|Compatible with|
+|---|---|---|
+|[A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age)|A campaign for the Neuvolics mod.|previous|
+|[A World At War, Prelude Journal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512502104332173493)|Page 2 of Wartime Alchemy, a journal meant as a prelude to a bigger project.|previous|
+|[Disjoint Alchemy](https://github.com/cloverpepsi/DisjointAlchemy)|A (short) campaign focused on puzzles with disjoint reagents and products.|previous|
+|[Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal)|Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.|previous|
+|[Exploring Impetal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1532682652786888826)|A small journal for impetal|previous|
+|[Investigation (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1545560930325106809)|A very small journal involving True Animismus and Fluxismus|previous|
+|[Reductive Metallurgy Campaign](https://github.com/icwass/ReductiveMetallurgyCampaign)|A campaign for the Reductive Metallurgy mod.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
+|[The Campain (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512504171931369712)|A short joke campaign using vanilla mechanics only. Happy late april fools.|previous|
+|[True Animismus Campaign](https://github.com/ItsKazyan/TrueAnimismusCampaign)|A campaign for the True Animismus mod.|previous|
 
 ### Atom focused mods
-- [Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions) A mod that adds glyphs and atoms that only a cheshire alchemist would understand  
-- [Complicated Elements](https://github.com/trines-alucia/ComplicatedElements): A mod that adds composite cardinals, and a glyph to create them.
-- [Extransmutations](https://github.com/Iris-xii/Extransmutations): Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.
-- [False Aether](https://github.com/ErikHaag/FalseAether): Adds new versions of salt, cardinals, and animismus.
-- [Fanolytics](https://github.com/Oekshum/Fanolytics): Adds atoms that respect the symmetries of the Fano plane.
-- [Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy): A mod that introduces the concept of half-promotions.
-- [Impetallurgy](https://github.com/andytampan/Impetallurgy): Added an alternate sets of organic metal, along with unique glyphs to handle both substance
-- [Metal Quintessence](https://github.com/andytampan/MetalQuintessence) A mod that adds chromium, the metallic analog of Quintessence.
-- [Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere): A mod which attempts to unify most other content mods together. (Not recommended for those new to modding)
-- [Neuvolics](https://github.com/ErikHaag/Neuvolics) Adds a new metal-like family of elements.
-- [Origami](https://github.com/Hi30MC/origami): Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.
-- [Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0): Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.
-- [Prima Materia](https://github.com/Wheattttt/PrimaMateria): Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.
-- [Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy): A mod that introduces glyphs that can demote metals.
-- [Sennmetals](https://github.com/Hi30MC/sennmetals): A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.
-- [True Animismus](https://github.com/ItsKazyan/TrueAn): A mod that introduces new ways to manipulate Vitae and Mors.
-- [True Salt](https://github.com/cloverpepsi/TrueSalt): Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.
-- [Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes): A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.
-- [Unstable Elements](https://github.com/l-Luna/UnstableElements): Adds unstable Aether and Uranium atoms, and a glyph for producing Uranium.
-- [Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781) A mod that introduce Vaca, and glyphs that interact with it.
+|Name|Description|Compatible with|
+|---|---|---|
+|[Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions)|A mod that adds glyphs and atoms that only a cheshire alchemist would understand|previous|
+|[Complicated Elements](https://github.com/trines-alucia/ComplicatedElements)|A mod that adds composite cardinals, and a glyph to create them.|previous|
+|[Extransmutations](https://github.com/Iris-xii/Extransmutations)|Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.|previous|
+|[False Aether](https://github.com/ErikHaag/FalseAether)|Adds new versions of salt, cardinals, and animismus.|previous|
+|[Fanolytics](https://github.com/Oekshum/Fanolytics)|Adds atoms that respect the symmetries of the Fano plane.|previous|
+|[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
+|[Impetallurgy](https://github.com/andytampan/Impetallurgy)|Added an alternate sets of organic metal, along with unique glyphs to handle both substance|previous|
+|[Metal Quintessence](https://github.com/andytampan/MetalQuintessence)|A mod that adds chromium, the metallic analog of Quintessence.|previous|
+|[Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere)|A mod which attempts to unify most other content mods together. (Not recommended for those new to modding)|previous|
+|[Neuvolics](https://github.com/ErikHaag/Neuvolics)|Adds a new metal-like family of elements.|previous|
+|[Origami](https://github.com/Hi30MC/origami)|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|previous|
+|[Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0)|Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.|previous|
+|[Prima Materia](https://github.com/Wheattttt/PrimaMateria)|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|previous"
+|[Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy)|A mod that introduces glyphs that can demote metals.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
+|[Sennmetals](https://github.com/Hi30MC/sennmetals)|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|previous|
+|[True Animismus](https://github.com/ItsKazyan/TrueAn)|A mod that introduces new ways to manipulate Vitae and Mors.|previous|
+|[True Salt](https://github.com/cloverpepsi/TrueSalt)|Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.|previous|
+|[Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes)|A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.|previous|
+|Unstable Elements|Adds unstable Aether and Uranium atoms, and a glyph for producing Uranium.|[previous](https://github.com/l-Luna/UnstableElements), [Community Edition](https://github.com/Fate-of-Adrastus/UnstableElementsCE-Test)|
+|[Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781)|A mod that introduce Vaca, and glyphs that interact with it.|previous|
 
 ### Other Content Mods
-- [Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory): Adds gameplay elements from "Infinifactory", like welders and conveyor belts.
-- [Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez): Adds gameplay elements from "Molek Syntez", i.e. the manipulators.
-- [Extrawners](https://github.com/Iris-xii/Extrawners): A mod that adds random inputs and multi-outputs, computation-like rules, catalysts and more. Mostly supersedes [Extransmissions](https://github.com/Iris-xii/Extransmissions).
-- [Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs): A mod that adds various glyphs of dubious use and comedy
-- [Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs): Adds glyphs of scaffolding that create a single instance of an atom on startup.
+|Name|Description|Compatible with|
+|---|---|---|
+|[Embrace Infinifactory](https://github.com/icwass/EmbraceInfinifactory)|Adds gameplay elements from "Infinifactory", like welders and conveyor belts.|previous|
+|[Embrace Molek Syntez](https://github.com/icwass/EmbraceMolekSyntez)|Adds gameplay elements from "Molek Syntez", i.e. the manipulators.|previous|
+|[Extrawners](https://github.com/Iris-xii/Extrawners)|A mod that adds random inputs and multi-outputs, computation-like rules, catalysts and more. Mostly supersedes [Extransmissions](https://github.com/Iris-xii/Extransmissions).|previous|
+|[Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs)|A mod that adds various glyphs of dubious use and comedy|previous|
+|[Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs)|Adds glyphs of scaffolding that create a single instance of an atom on startup.|previous|
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
