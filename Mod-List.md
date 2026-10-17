@@ -44,6 +44,7 @@
 |[Fanolytics](https://github.com/Oekshum/Fanolytics)|Adds atoms that respect the symmetries of the Fano plane.|previous|
 |[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
 |[Impetallurgy](https://github.com/andytampan/Impetallurgy)|Added an alternate sets of organic metal, along with unique glyphs to handle both substance|previous|
+|[Libraic Elements](https://github.com/IAmBored141/LibraicElements)|A mod which adds Carbon, and explores the natures of Morality. Interfaces with False Aether if present.|previous|
 |[Metal Quintessence](https://github.com/andytampan/MetalQuintessence)|A mod that adds chromium, the metallic analog of Quintessence.|previous|
 |[Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere)|A mod which attempts to unify most other content mods together. (Not recommended for those new to modding)|previous|
 |[Neuvolics](https://github.com/ErikHaag/Neuvolics)|Adds a new metal-like family of elements.|previous|
