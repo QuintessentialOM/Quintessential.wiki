@@ -70,7 +70,7 @@
 
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
-The [TemplateMod](https://github.com/QuintessentialOM/TemplateMod) is also available as reference and mod template. See [Getting Started](https://github.com/QuintessentialOM/Quintessential/wiki/Getting-Started#code-modding) for further details.
+The [TemplateMod](https://github.com/QuintessentialOM/TemplateMod) is also available as reference and mod template. See [Getting Started](Getting-Started#code-modding) for further details.
 
 ### External webtools and programs
 - [Opus Magnum Mapping](https://github.com/Fate-of-Adrastus/om_mappings/blob/main/named/mappings_previous_0.1.0.txt) A mapping dictionary of the ingame code
