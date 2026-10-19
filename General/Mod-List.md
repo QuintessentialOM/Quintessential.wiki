@@ -8,7 +8,7 @@
 |Name|Description|Compatible with|
 |---|---|---|
 |[Brimstone](https://github.com/ErikHaag/Brimstone)|An API for Quintessential of common procedures.|previous|
-|[Lithos](https://github.com/CharlotteDaemon/Bloods-of-Metallurgy)|An API for CEQuintessential containing common procedures. The direct Successor for Brimstone.|Community Edition|
+|[Lithos](https://github.com/ErikHaag/Lithos/releases/tag/0.0.2)|An API for CEQuintessential containing common procedures. The direct Successor for Brimstone.|Community Edition|
 
 ### QoL and Utility mods
 |Name|Description|Compatible with|
