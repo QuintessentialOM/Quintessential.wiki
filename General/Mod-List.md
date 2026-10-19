@@ -2,7 +2,7 @@
 
 **Note:** A major update to modding infrastructure has just been released. There are now two versions of the game for modding:
 * **Previous** is/was a very old version of the game which was the first version to get modding support, doesn't have newer features like the _De Re Metallica_ expansion or [automatic leaderboard submissions](https://github.com/F43nd1r/zachtronics-leaderboard-bot/wiki/How-to-submit-from-within-the-game), but is what most mods are compatible with right now. Known as **previous** in Steam's “Game Versions & Betas” menu.
-* The **Community Edition**, which is up to date with the official release of the game and includes advanced features even without mods (e.g. zoom), but doesn't have many mods ported to it yet.
+* The **Community Edition** is up to date with the official release of the game and includes advanced features even without mods (e.g. zoom), but doesn't have many mods ported to it yet.
 
 ### Library mods
 |Name|Description|Compatible with|
@@ -40,7 +40,7 @@
 |---|---|---|
 |[Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions)|A mod that adds glyphs and atoms that only a cheshire alchemist would understand|previous|
 |[Complicated Elements](https://github.com/trines-alucia/ComplicatedElements)|A mod that adds composite cardinals, and a glyph to create them.|previous|
-|[Extransmutations](https://github.com/Iris-xii/Extransmutations)|Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.|[previous](https://github.com/Iris-xii/Extransmutations), [Community Edition](https://github.com/Iris-xii/Extransmutations2)|
+|Extransmutations|Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.|[previous](https://github.com/Iris-xii/Extransmutations), [Community Edition](https://github.com/Iris-xii/Extransmutations2)|
 |[False Aether](https://github.com/ErikHaag/FalseAether)|Adds new versions of salt, cardinals, and animismus.|previous|
 |[Fanolytics](https://github.com/Oekshum/Fanolytics)|Adds atoms that respect the symmetries of the Fano plane.|previous|
 |[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
@@ -51,7 +51,7 @@
 |Neuvolics|Adds a new family of elements halfway between metals and cardinals.|[previous](https://github.com/ErikHaag/Neuvolics), [Community Edition](https://github.com/Hi30MC/neuvolics-ce/releases/tag/1.0.1)|
 |Origami|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|[previous](https://github.com/Hi30MC/origami), [Community Edition](https://github.com/Hi30MC/origami-ce/releases/tag/1.0.0)|
 |[Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0)|Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.|previous|
-|[Prima Materia](https://github.com/Wheattttt/PrimaMateria)|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|previous"
+|[Prima Materia](https://github.com/Wheattttt/PrimaMateria)|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|previous|
 |[Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy)|A mod that introduces glyphs that can demote metals.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
 |[Sennmetals](https://github.com/Hi30MC/sennmetals)|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|previous|
 |[True Animismus](https://github.com/ItsKazyan/TrueAn)|A mod that introduces new ways to manipulate Vitae and Mors.|previous|
