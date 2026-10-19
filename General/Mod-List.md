@@ -47,7 +47,7 @@
 |[Libraic Elements](https://github.com/IAmBored141/LibraicElements)|A mod which adds Carbon, and explores the natures of Morality. Interfaces with False Aether if present.|previous|
 |[Metal Quintessence](https://github.com/andytampan/MetalQuintessence)|A mod that adds chromium, the metallic analog of Quintessence.|previous|
 |[Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere)|A mod which attempts to unify most other content mods together. (Not recommended for those new to modding)|previous|
-|[Neuvolics](https://github.com/ErikHaag/Neuvolics)|Adds a new metal-like family of elements.|previous|
+|Neuvolics|Adds a new family of elements halfway between metals and cardinals.|[previous](https://github.com/ErikHaag/Neuvolics), [Community Edition](https://github.com/Hi30MC/neuvolics-ce/releases/tag/1.0.1)|
 |[Origami](https://github.com/Hi30MC/origami)|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|previous|
 |[Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0)|Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.|previous|
 |[Prima Materia](https://github.com/Wheattttt/PrimaMateria)|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|previous"
