@@ -40,7 +40,7 @@
 |---|---|---|
 |[Alchemical Inversions](https://github.com/Directrix777/AlchemicalInversions)|A mod that adds glyphs and atoms that only a cheshire alchemist would understand|previous|
 |[Complicated Elements](https://github.com/trines-alucia/ComplicatedElements)|A mod that adds composite cardinals, and a glyph to create them.|previous|
-|[Extransmutations](https://github.com/Iris-xii/Extransmutations)|Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.|previous|
+|[Extransmutations](https://github.com/Iris-xii/Extransmutations)|Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.|[previous](https://github.com/Iris-xii/Extransmutations), [Community Edition](https://github.com/Iris-xii/Extransmutations2)|
 |[False Aether](https://github.com/ErikHaag/FalseAether)|Adds new versions of salt, cardinals, and animismus.|previous|
 |[Fanolytics](https://github.com/Oekshum/Fanolytics)|Adds atoms that respect the symmetries of the Fano plane.|previous|
 |[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
