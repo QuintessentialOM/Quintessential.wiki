@@ -51,7 +51,7 @@
 |Neuvolics|Adds a new family of elements halfway between metals and cardinals.|[previous](https://github.com/ErikHaag/Neuvolics), [Community Edition](https://github.com/Hi30MC/neuvolics-ce/releases/tag/1.0.1)|
 |Origami|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|[previous](https://github.com/Hi30MC/origami), [Community Edition](https://github.com/Hi30MC/origami-ce/releases/tag/1.0.0)|
 |[Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0)|Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.|previous|
-|[Prima Materia](https://github.com/Wheattttt/PrimaMateria)|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|previous|
+|Prima Materia|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|[previous](https://github.com/Wheattttt/PrimaMateria), [Community Edition](https://github.com/Wheattttt/PrimaMateria)|
 |[Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy)|A mod that introduces glyphs that can demote metals.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
 |[Sennmetals](https://github.com/Hi30MC/sennmetals)|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|previous|
 |[True Animismus](https://github.com/ItsKazyan/TrueAn)|A mod that introduces new ways to manipulate Vitae and Mors.|previous|
