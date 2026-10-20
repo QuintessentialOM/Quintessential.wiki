@@ -53,7 +53,7 @@
 |[Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0)|Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.|previous|
 |Prima Materia|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|[previous](https://github.com/Wheattttt/PrimaMateria), [Community Edition](https://github.com/Wheattttt/PrimaMateria)|
 |[Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy)|A mod that introduces glyphs that can demote metals.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
-|[Sennmetals](https://github.com/Hi30MC/sennmetals)|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|previous|
+|Sennmetals|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|[previous](https://github.com/Hi30MC/sennmetals), [Community Edition]( https://github.com/Hi30MC/sennmetals-ce)|
 |[True Animismus](https://github.com/ItsKazyan/TrueAn)|A mod that introduces new ways to manipulate Vitae and Mors.|previous|
 |[True Salt](https://github.com/cloverpepsi/TrueSalt)|Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.|previous|
 |[Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes)|A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.|previous|
