@@ -26,4 +26,5 @@
 </details>
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-and-Recipes)<br>
 </details>
