@@ -128,7 +128,7 @@ public static bool BasicProjection(patch_Sim sim, Part part) {
 
 ### Quint Calcification
 
-![quint_calcification.gif](./For-Mod-developers/quint_calcification.gif)
+![quint_calcification.gif](./For_Mod_developers/quint_calcification.gif)
 
 ```c#
 public static void Register() { // Called on LoadContent.
@@ -164,7 +164,7 @@ public static bool QuintCalcification(Sim sim, Part part){
 
 ### Momentum rejection
 
-![momentum_rejection.gif](./For-Mod-developers/momentum_rejection.gif)
+![momentum_rejection.gif](./For_Mod_developers/momentum_rejection.gif)
 
 ```c#
 public static void Register() { // Called on LoadContent.
