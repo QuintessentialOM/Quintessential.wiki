@@ -56,7 +56,7 @@
 |Sennmetals|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|[previous](https://github.com/Hi30MC/sennmetals), [Community Edition]( https://github.com/Hi30MC/sennmetals-ce)|
 |[True Animismus](https://github.com/ItsKazyan/TrueAn)|A mod that introduces new ways to manipulate Vitae and Mors.|previous|
 |[True Salt](https://github.com/cloverpepsi/TrueSalt)|Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.|previous|
-|[Uncommon Alchemical Primes](https://github.com/Wheattttt/UncommonAlchemicalPrimes)|A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.|previous|
+|Uncommon Alchemical Primes|A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.|[previous](https://github.com/Wheattttt/UncommonAlchemicalPrimes/releases/tag/v0.2.1), [Community Edition](https://github.com/Wheattttt/UncommonAlchemicalPrimes)|
 |Unstable Elements|Adds unstable Aether and Uranium atoms, and a glyph for producing Uranium.|[previous](https://github.com/l-Luna/UnstableElements), [Community Edition](https://github.com/Fate-of-Adrastus/UnstableElementsCE-Test)|
 |[Vacancy (Discord link)](https://discord.com/channels/278707932089155584/1238621882652033094/1244388366133493781)|A mod that introduce Vaca, and glyphs that interact with it.|previous|
 
