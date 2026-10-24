@@ -46,7 +46,7 @@
 |[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
 |[Impetallurgy](https://github.com/andytampan/Impetallurgy)|Added an alternate sets of organic metal, along with unique glyphs to handle both substance|previous|
 |[Libraic Elements](https://github.com/IAmBored141/LibraicElements)|A mod which adds Carbon, and explores the natures of Morality. Interfaces with False Aether if present.|previous|
-|[Metal Quintessence](https://github.com/andytampan/MetalQuintessence)|A mod that adds chromium, the metallic analog of Quintessence.|previous|
+|Metal Quintessence|A mod that adds chromium, the metallic analog of Quintessence.|[previous](https://github.com/andytampan/MetalQuintessence), [Community Edition](https://github.com/andytampan/MetalQuintessence-CE) |
 |[Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere)|A mod which attempts to unify most other content mods together. (Not recommended for those new to modding)|previous|
 |Neuvolics|Adds a new family of elements halfway between metals and cardinals.|[previous](https://github.com/ErikHaag/Neuvolics), [Community Edition](https://github.com/Hi30MC/neuvolics-ce/releases/tag/1.0.1)|
 |Origami|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|[previous](https://github.com/Hi30MC/origami), [Community Edition](https://github.com/Hi30MC/origami-ce/releases/tag/1.0.0)|
