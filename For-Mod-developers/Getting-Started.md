@@ -79,7 +79,7 @@ public class ModClass : QuintessentialMod, IDataMod {
     public override string ModId => "my_modid";
 
     public override void Load() {
-        Settings = new TestSettings();
+        Settings = new MySettings();
     }
     
     // ...
