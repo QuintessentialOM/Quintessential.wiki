@@ -6,6 +6,7 @@
 </summary>
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to mod the game](How-to-mod-the-game)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Modded OM File Structure](Modded-OM-File-Structure)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mod List](Mod-List)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unofficial Mods Wiki](Unofficial-Mods-Wiki)<br>
 </details>
