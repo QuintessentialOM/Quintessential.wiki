@@ -43,6 +43,11 @@
 
 # Linux
 
+See <https://github.com/fenhl/mod-om> for automated setup. Alternatively, follow the manual instructions below.
+
+<details>
+<summary>Manual instructions</summary>
+
 1. Install the .NET 10 SDK and runtime.
     * You can follow this guide to get .NET on Linux: [https://docs.microsoft.com/en-us/dotnet/core/install/linux](https://docs.microsoft.com/en-us/dotnet/core/install/linux)
 2. You will also need `git` and `mono`. You can most likely install these using your Linux distribution's package manager.
@@ -85,7 +90,14 @@
     * Puzzles: `~/.local/share/Opus Magnum/Modded/custom`
     * Solutions: `~/.local/share/Opus Magnum/Modded`
 
+</details>
+
 # macOS
+
+See <https://github.com/fenhl/mod-om> for automated setup. Alternatively, follow the manual instructions below.
+
+<details>
+<summary>Manual instructions</summary>
 
 1. Install the .NET 10 SDK and runtime, as well as `git` and `mono`.
     * You can do this using [Homebrew](https://brew.sh/): `brew install dotnet@10 git mono`
@@ -129,3 +141,5 @@
     * Solutions: `/Users/[YOU]/Library/Application Support/Opus Magnum/Modded`
 
     The Library folder is hidden by default; you may have use Go > Go to Folder… in Finder to navigate there.
+
+</details>
