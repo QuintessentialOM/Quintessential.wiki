@@ -42,7 +42,7 @@
 |Complicated Elements|A mod that adds composite cardinals, and a glyph to create them.|[previous](https://github.com/trines-alucia/ComplicatedElements), [Community Edition](https://github.com/IAmBored141/ComplicatedElementsCE)|
 |Extransmutations|Adds a plethora of cardinal-focused transmutations and glyphs, along with Ichor.|[previous](https://github.com/Iris-xii/Extransmutations), [Community Edition](https://github.com/Iris-xii/Extransmutations2)|
 |[False Aether](https://github.com/ErikHaag/FalseAether)|Adds new versions of salt, cardinals, and animismus.|previous|
-|[Fanolytics](https://github.com/Oekshum/Fanolytics)|Adds atoms that respect the symmetries of the Fano plane.|previous|
+|Fanolytics|Adds atoms that respect the symmetries of the Fano plane.|[previous](https://github.com/Oekshum/Fanolytics), [Community Edition](https://github.com/Oekshum/FanolyticsCE)|
 |[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
 |[Impetallurgy](https://github.com/andytampan/Impetallurgy)|Added an alternate sets of organic metal, along with unique glyphs to handle both substance|previous|
 |[Libraic Elements](https://github.com/IAmBored141/LibraicElements)|A mod which adds Carbon, and explores the natures of Morality. Interfaces with False Aether if present.|previous|
