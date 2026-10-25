@@ -1,7 +1,7 @@
 
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
 
-<details open>
+<details>
 <summary>&emsp;&ensp;&nbsp;<a>For Players</a>
 </summary>
 
@@ -21,7 +21,7 @@
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Tags](Tags)<br>
-<details>
+<details open>
 <summary>
 &emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
 </summary>
