@@ -22,9 +22,7 @@
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Tags](Tags)<br>
 <details>
-<summary>
-&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
-</summary>
+<summary>&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a></summary>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
 </details>
