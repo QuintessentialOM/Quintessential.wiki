@@ -6,26 +6,27 @@
 </summary>
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to mod the game](How-to-mod-the-game)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Modded OM File Structure](Modded-OM-File-Structure)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mod List](Mod-List)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unofficial Mods Wiki](Unofficial-Mods-Wiki)<br>
 </details>
 
-<details>
+<details open>
 <summary>&emsp;&ensp;&nbsp;<a>For Mod developers</a>
 </summary>
 
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Getting Started](Getting-Started)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Tasks System](The-Tasks-System)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Localization](Localization)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Tags](Tags)<br>
 <details>
-<summary>&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
+<summary>
+
+&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
 </summary>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
 </details>
-
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 </details>
-
