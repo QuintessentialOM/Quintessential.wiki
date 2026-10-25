@@ -1,7 +1,7 @@
 
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
 
-<details>
+<details open>
 <summary>&emsp;&ensp;&nbsp;<a>For Players</a>
 </summary>
 

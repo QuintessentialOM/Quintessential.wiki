@@ -11,7 +11,7 @@
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unofficial Mods Wiki](Unofficial-Mods-Wiki)<br>
 </details>
 
-<details>
+<details open>
 <summary>&emsp;&ensp;&nbsp;<a>For Mod developers</a>
 </summary>
 
