@@ -1,31 +1,31 @@
 
-&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="Home">Home</a>
+&emsp;<a href="Home">Home</a>
 
-<details>
-<summary>&emsp;&ensp;&nbsp;<a>For Players</a>
+<details open>
+<summary>&thinsp;For Players
 </summary>
 
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to mod the game](How-to-mod-the-game)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Modded OM File Structure](Modded-OM-File-Structure)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mod List](Mod-List)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unofficial Mods Wiki](Unofficial-Mods-Wiki)<br>
+&emsp;[How to mod the game](How-to-mod-the-game)<br>
+&emsp;[Modded OM File Structure](Modded-OM-File-Structure)<br>
+&emsp;[Mod List](Mod-List)<br>
+&emsp;[Unofficial Mods Wiki](Unofficial-Mods-Wiki)<br>
 </details>
 
 <details open>
-<summary>&emsp;&ensp;&nbsp;<a>For Mod developers</a>
+<summary>&thinsp;For Mod developers
 </summary>
 
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Getting Started](Getting-Started)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Tasks System](The-Tasks-System)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Localization](Localization)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Tags](Tags)<br>
+&emsp;[Getting Started](Getting-Started)<br>
+&emsp;[The Tasks System](The-Tasks-System)<br>
+&emsp;[Localization](Localization)<br>
+&emsp;[Tags](Tags)<br>
 <details open>
-<summary>&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Patches">Patches</a>
+<summary>&thinsp;<a href="Patches">Patches</a>
 </summary>
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
+&emsp;[ILInjects](ILInjects)<br>
 </details>
 
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
-&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
+&emsp;[Components](Components)<br>
+&emsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 </details>
