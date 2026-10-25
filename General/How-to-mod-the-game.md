@@ -1,5 +1,8 @@
 [Windows](#windows) • [Linux](#linux) • [macOS](#macos)
 
+> [!TIP]
+> If you are running into issues comprehending what files go where, there is an example file structure on the [Modded OM File Structure](https://github.com/QuintessentialOM/Quintessential/wiki/Modded-OM-File-Structure) page for reference.
+
 # Windows
 1. Change to the Community Edition
     1. If you're using Steam, select Opus Magnum, click on Manage (*gear icon*)
