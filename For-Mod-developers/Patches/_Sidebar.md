@@ -18,14 +18,13 @@
 &emsp;[Getting Started](Getting-Started)<br>
 &emsp;[The Tasks System](The-Tasks-System)<br>
 &emsp;[Localization](Localization)<br>
+&emsp;[Components](Components)<br>
+&emsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 &emsp;[Tags](Tags)<br>
+</details>
 <details open>
 <summary>&thinsp;<a href="Patches">Patches</a>
 </summary>
 
 &emsp;[ILInjects](ILInjects)<br>
-</details>
-
-&emsp;[Components](Components)<br>
-&emsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 </details>
