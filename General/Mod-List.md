@@ -69,6 +69,11 @@
 |[Misc. Glyphs](https://github.com/ErikHaag/MiscGlyphs)|A mod that adds various glyphs of dubious use and comedy|previous|
 |[Scaffolding Glyphs](https://github.com/icwass/ScaffoldingGlyphs)|Adds glyphs of scaffolding that create a single instance of an atom on startup.|previous|
 
+### Texture/Resource Packs 
+(These are installed by directly replacing the files in your game.)
+|Name|Description|Compatible With|
+|---|---|---|
+|[OM: Done and Rusted](https://drive.google.com/drive/folders/1HXpyf4iI-yKr0aHoP1zsjaqRh2lXjIjp)|It seems it's been at least half a century since anyone has used these mysterious mechanisms. However, looks are, in this case, quite deceiving. It is simply a cosmetic choice.|Any|
 Check out projects tagged with [quintessential-mod](https://github.com/topics/quintessential-mod) for more.
 
 The [TemplateMod](https://github.com/QuintessentialOM/TemplateMod) is also available as reference and mod template. See [Getting Started](Getting-Started#code-modding) for further details.
