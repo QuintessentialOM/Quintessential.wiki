@@ -68,7 +68,7 @@ p.TryGetComponent("modid:my_component", out IPartComponent myComponent);
 If the holder has the `RegisterComponent` method, it should be called somewhere in the Content phase.<br/>
 Here you can provide a Codec for your component to be serialized with.
 ```c#
-static readonly Codec<IPartComponent> CODEC = Codec.Create(...);
+static readonly Codec<IPartComponent> CODEC = Codec<IPartComponent>.Create(...);
 // In LoadContent:
 Part.RegisterComponent("modid:my_component", MyComponent.CODEC);
 ```
@@ -79,6 +79,8 @@ The following holders support component serialization:
 * Part
 * Solution
 * Puzzle
+
+See [Codecs](Codecs) for a more in depth guide.
 
 ## Events & Callbacks
 

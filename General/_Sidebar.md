@@ -19,6 +19,7 @@
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Tasks System](The-Tasks-System)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Localization](Localization)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Components](Components)<br>
+&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Codecs](Codecs)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Transmutations & Recipes](Transmutations-&-Recipes)<br>
 &emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Tags](Tags)<br>
 <details>
