@@ -8,7 +8,7 @@
 |Name|Description|Compatible with|
 |---|---|---|
 |[Brimstone](https://github.com/ErikHaag/Brimstone)|An API for Quintessential of common procedures.|previous|
-|[Lithos](https://github.com/ErikHaag/Lithos/releases/tag/0.0.2)|An API for CEQuintessential containing common procedures. The direct Successor for Brimstone.|Community Edition|
+|[Lithos](https://github.com/ErikHaag/Lithos)|An API for CEQuintessential containing common procedures. The direct Successor for Brimstone.|Community Edition|
 
 ### QoL and Utility mods
 |Name|Description|Compatible with|
@@ -49,7 +49,7 @@
 |Metal Quintessence|A mod that adds chromium, the metallic analog of Quintessence.|[previous](https://github.com/andytampan/MetalQuintessence), [Community Edition](https://github.com/andytampan/MetalQuintessence-CE) |
 |[Miraculum Edere](https://github.com/IAmBored141/MiraculumEdere)|A mod which attempts to unify most other content mods together. (Not recommended for those new to modding)|previous|
 |Neuvolics|Adds a new family of elements halfway between metals and cardinals.|[previous](https://github.com/ErikHaag/Neuvolics), [Community Edition](https://github.com/Hi30MC/neuvolics-ce)|
-|Origami|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|[previous](https://github.com/Hi30MC/origami), [Community Edition](https://github.com/Hi30MC/origami-ce/releases/tag/1.0.0)|
+|Origami|Adds the orimetals, a twelve-atom family that transforms like the [alternating group A₄](https://groupprops.subwiki.org/wiki/Alternating_group:A4). Interfaces with the Senneumetals when present.|[previous](https://github.com/Hi30MC/origami), [Community Edition](https://github.com/Hi30MC/origami-ce)|
 |[Prima Cyclia](https://github.com/cloverpepsi/PrimaCyclia/releases/tag/v1.0.0)|Adds Sulfur and incorporates it into a cycle of primes alongside the existing Quicksilver, Vitae, and Mors. Also adds Oxygen and Phlogiston, accompanying Sulfur as a small family of volatile elements.|previous|
 |Prima Materia|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|[previous](https://github.com/Wheattttt/PrimaMateria), [Community Edition](https://github.com/Wheattttt/PrimaMateria)|
 |[Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy)|A mod that introduces glyphs that can demote metals.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
