@@ -45,7 +45,7 @@ cursor.TryGotoNext(MoveType.After,
     instr => instr.MatchCallvirt("Sim", "GetSolution"));
 ```
 The example will find the next place in the IL code where the `Ldarg0` instruction is followed by a `Callvirt` instruction to the `Sim::GetSolution` method,<br>
-and set the cursor position before the first match.
+and set the cursor position after the first match.
 
 A different way to move around is using the cursor index:
 ```c#
@@ -90,11 +90,11 @@ Different instructions need different operands.
 * These instructions also have St... variants that store to the given argument, local, or variable.
 * `Call` instructions need a `MethodReference` to call.
 
-You can get these by stealing them from the edited method with something like:
+You can get `FieldReference`s and `MethodReference`s by stealing them from the edited method with something like:
 ```c#
 cursor.TryGotoNext(MoveType.Before,
     instr => instr.MatchCallvirt("Molecule", "Clone"));
-MethodReference clone = (MethodReference)cursor.Next;
+MethodReference clone = (MethodReference)cursor.Next.Operand;
 
 // Or use to get the next method and move to it:
 MethodReference getCurrent = null;
@@ -104,15 +104,38 @@ referenceCursor.TryGotoNext(instr => instr.MatchCall(out getCurrent));
 Or by searching for them in the assembly:
 ```c#
 TypeDefinition sim = MonoModRule.Modder.FindType("Sim").Resolve();
-MethodDefinition runCycleGlyphs = sim.Methods.First(f => f.Name.Equals("RunCycleGlyphs"));
+MethodDefinition runCycleGlyphs = sim.Methods.FindMethod("RunCycleGlyphs");
 ```
 
-You can even create a new local variable:
+`MonoModRule.Modder.FindType` can locate any type by its full name (i.e. including namespaces), including types from your mod or the mods you depend on. Note however that if you want to want to use a method or field defined on a `patch_` class, these have already been merged with their target classes by the time `ILInject`s run, so you'll need to use the target class type, not the `patch_`.
+
+With a `TypeReference` or `TypeDefinition` you create a new local variable:
 ```c#
 TypeDefinition atomType = MonoModRule.Modder.FindType("AtomType").Resolve();
 
 method.Body.Variables.Add(new VariableDefinition(atomType));
 VariableDefinition newAtomVariable = method.Body.Variables[^1];
+```
+
+Adding your own methods and calling them from patches can be a useful way to avoid having to write large amounts of IL code. For example:
+```c#
+public patch_SomeClass {
+    [MonoModILInject("TargetMethod")]
+    public static void PatchTargetMethod(MethodDefinition method, CustomAttribute attrib) {
+        ILCursor cursor = new(new ILContext(method));
+        TypeDefinition someClass = MonoModRule.Modder.FindType("SomeClass").Resolve();
+        MethodDefinition doSomething = someClass.FindMethod("yourmodid_DoSomething");
+        // Put method params onto stack. this example assumes that TargetMethod is non-static and has an int parameter.
+        cursor.EmitLdarg0();
+        cursor.EmitLdarg1();
+        cursor.EmitCall(doSomething);
+        // return value of your method (if non-void) is now on the stack; do whatever else you need with it
+    }
+    // prefix added methods with your mod id to avoid collisions with other mods' added methods.
+    private static string yourmodid_DoSomething(SomeClass instance, int someOtherParameter) {
+        // do whatever you want in here
+    }
+}
 ```
 
 To learn more about the specific opCodes visit the [Microsoft documentation](https://learn.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes?view=net-11.0#fields).
