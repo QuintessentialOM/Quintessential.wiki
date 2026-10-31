@@ -55,6 +55,7 @@
 |Prima Materia|Adds Sulfur, a new ring of elements associated with it, and Primae, the underlying substance that gives the world form.|[previous](https://github.com/Wheattttt/PrimaMateria), [Community Edition](https://github.com/Wheattttt/PrimaMateria)|
 |[Reductive Metallurgy](https://github.com/icwass/ReductiveMetallurgy)|A mod that introduces glyphs that can demote metals.|previous (but the _De Re Metallica_ expansion is its spiritual successor)|
 |Sennmetals|A mod that adds the Sennmetals, the anti- counterpart to the Neumetals.|[previous](https://github.com/Hi30MC/sennmetals), [Community Edition]( https://github.com/Hi30MC/sennmetals-ce)|
+|Sosiac Elements|Adds 9 elements with 2 halves of 3 types each, and a way to combine them.|[Community Edition](https://github.com/Oekshum/SosiacElements)|
 |[True Animismus](https://github.com/ItsKazyan/TrueAn)|A mod that introduces new ways to manipulate Vitae and Mors.|previous|
 |[True Salt](https://github.com/cloverpepsi/TrueSalt)|Adds two new "tiers" of salt and related glyphs, as well as a glyph that can turn any atom into salt.|previous|
 |Uncommon Alchemical Primes|A modular mod that adds several sets of elements and glyphs that can be toggled on/off by campaign mods.|[previous](https://github.com/Wheattttt/UncommonAlchemicalPrimes/releases/tag/v0.2.1), [Community Edition](https://github.com/Wheattttt/UncommonAlchemicalPrimes)|
