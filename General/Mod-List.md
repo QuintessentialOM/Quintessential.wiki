@@ -14,6 +14,7 @@
 |Name|Description|Compatible with|
 |---|---|---|
 |[Alchemi-Net](https://discord.com/channels/278707932089155584/1238621882652033094/1246243544084119622)|Adds a [Gopher](https://en.wikipedia.org/wiki/Gopher_(protocol)) browser, allowing you to browse [events](https://gopher.floodgap.com/gopher/gw?a=events.critelli.technology) in-game.|previous|
+|[CitrusQOL](https://github.com/andytampan/CitriusQOL)|Adds a number of QoL features, like easy overlap, track-editing hotkeys, and more.|Community Edition|
 |[CollisionPatch](https://drive.google.com/file/d/1N4bEFI6yK-Q5nA_ahT78Ni2SXo8Sf0zW/view?usp=sharing)|Makes the collision the same as newest version of the game. Zip file archived by Haxton, mod made by icwass|previous (no longer required on Community Edition)|
 |[FrameratePatch](https://github.com/icwass/FrameratePatch)|Improves game performance with code tweaks.|previous|
 |[FTSIGCTU](https://github.com/icwass/FTSIGCTU)|Adds a number of QOL features, like mirroring parts, a track-editing tool, and more.|previous|
