@@ -9,6 +9,7 @@
 |---|---|---|
 |[Brimstone](https://github.com/ErikHaag/Brimstone)|An API for Quintessential of common procedures.|previous|
 |[Lithos](https://github.com/ErikHaag/Lithos)|An API for CEQuintessential containing common procedures. The direct Successor for Brimstone.|Community Edition|
+|[Tweakaroo](https://github.com/Fate-of-Adrastus/Tweakaroo)|Tweakaroo allows you to edit constant fields in game, so you don't have to eyeball them.|Community Edition|
 
 ### QoL and Utility mods
 |Name|Description|Compatible with|
