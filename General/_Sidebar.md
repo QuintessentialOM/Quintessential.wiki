@@ -29,4 +29,14 @@
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ILInjects](ILInjects)<br>
 </details>
+<details>
+<summary>
+&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Registry">Registry</a>
+</summary>
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Atoms](Atoms)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Bonds](Bonds)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Parts](Parts)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Instructions](Instructions)<br>
+</details>
 </details>
