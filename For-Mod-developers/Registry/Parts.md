@@ -5,8 +5,7 @@
 // Register the PartType with rendering code.
 MyModClass.Instance.AddPartType(PartType type, string id, PartRendererDelegate renderer);
 
-// Adding a part to the selection panel on the left side
-// of the Solution editor. 
+// Adding a part to the parts panel on the left side of the Solution editor. 
 
 // Add a PartType to the end of the Glyphs or the Mechanisms panel.
 QApi.AddPartTypeToPanel(PartType type, bool mechanism);
@@ -24,7 +23,7 @@ QApi.AddPartTypeSectionToPanel(List<PartType> parts, LocString name, string afte
 MyModClass.Instance.AddPuzzlePermission(string id);
 
 // Binds a delegate to a part to call each cycle.
-// Note that a Recipe must be added to the for this to be invoked.
+// Note that at least one Recipe must be added to the part for this to be invoked.
 QApi.BindGlyphCycle(PartType partType,
     new PartCycleDelegate(executionType, @delegate)
 );
@@ -35,6 +34,7 @@ MyModClass.Instance.AddRecipe(GlyphRecipe recipe, Identifier recipeId, Identifie
 // it must register an empty Recipe by calling:
 MyModClass.Instance.AddRecipe(new(), Identifier recipeId, Identifier partId);
 ```
+More on recipes: [Transmutations & Recipes](Transmutations-&-Recipes)
 
 ## PartType fields
 
@@ -45,7 +45,7 @@ public Texture iconTexture;
 public Texture iconHoverTexture;
 
 // The glow and the stroke texture for the part.
-// Should be set for non glyphs, but for glyphs Quint can autogenerate them.
+// Should be set for non glyphs, but for glyphs Quint can autogenerate them*.
 public Texture glowTexture;
 public Texture strokeTexture;
 // * Quint can't yet generate stroke Textures.
@@ -56,15 +56,14 @@ public PuzzlePermissions permissionCategory;
 
 // The custom permission requirement for the part.
 public Predicate<HashSet<Identifier>> CustomPermissionCheck;
-// Should be set to something something like:
+// Should be set to something like:
 CustomPermissionCheck = perms =>
     perms.Contains(MyModClass.Instance.GetIdentifier("id"));
-// for checking a custom permission.
 
 // The cost of the part.
 public int cost;
 
-// If true only a single part can placed in a Solution.
+// If true only a single part can be placed in a Solution.
 public bool isUnique;
 // If true the part will not be able to be moved into a different production chamber.
 public bool IsForced;
@@ -94,7 +93,7 @@ public bool isArmLike;
 // Can be used to mark a part as a wheel even if it has no attachedAtoms
 public bool isWheelLike;
 
-// Decides collision layer for the part.
+// Decides the placement collision layer for the part.
 // Default is TopAndBottom, arms are Top, and tracks are Bottom. 
 public PartTypeLayer layer;
 
@@ -108,13 +107,13 @@ public Dictionary<HexIndex, AtomType> attachedAtoms;
 public BonderInfo[] bonders;
 
 // Set it to a value to show the program index of a programmable part or hide it.
-// By default it shows it for non isFullHexCover parts.
+// By default it's shown for non isFullHexCover parts.
 public bool? showProgramIndex;
-// Add an offset to the shown program index.
+// Add an offset for the program index.
 public Vector2 programIndexOffset;
 
 // The following fields are set by Quint and shouldn't be set by your mod.
-// If you want to change them anyway do them after registering the
+// If you want to change them anyway, do them after registering the
 // PartType with the AddPartType method.
 
 // The Id of the PartType, default value: 'mod_id:id'
@@ -141,7 +140,7 @@ public readonly HexIndex hexPos2;
 // Whether this is an unbonder.
 public bool isUnbond;
 
-// The bondTypes to add/remove from the molecules
+// The bondTypes to add/remove from molecules
 public List<BondType> bondTypes;
 
 // A tag and a list for deciding which atoms can the bonder act on.

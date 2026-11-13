@@ -20,17 +20,17 @@ MyModClass.Instance.AddPartType(type, "my_part");
 Miscellaneous features are documented here, see Atoms, Parts and Instructions for methods related to them.
 
 ```c#
-// Adds a new PuzzleOption to each puzzle 
+// Adds a new PuzzleOption to the puzzle editor 
 PuzzleOption p = ...
 QApi.AddPuzzleOption(p);
 
-// Add a production chamber
+// Adds a production chamber
 ProductionChamber chamber = ...
 bool autoCentre = false; // optional
 QApi.AddProductionChamber(MyModClass.Instance, "ChamberId", chamber, autoCentre);
 
-// Adds a prefix to an diatomic molecule based on the augmenting AtomType *aType*.
-// The *prefix* LocString should contain {0} that gets replaced by the Name of the other atom.
+// Adds a prefix to an diatomic molecule based on the augmenting AtomType.
+// The LocString should contain {0} that gets replaced by the Name of the other atom.
 // Example:
 QApi.AddMoleculeName(AtomTypes.quicksilver, Translations.WithAllLanguages("Reactive {0}"));
 
@@ -42,7 +42,7 @@ QApi.AddMoleculeName(moleculeChecker, name);
 // Gets the settings for the first mod with the provided setting type.
 QApi.GetSettingsByType<SettingType>();
 
-// Calls the provided delegate each cycle with the provided timing.
+// Calls the provided delegate each simulation cycle with the provided timing.
 QApi.AddCycleEvent(new(executionType, @delegate));
 QApi.AddCycleEvent(new(executionType, (Sim sim, CycleEventExecutionType executionType) => {
     ...
@@ -54,9 +54,9 @@ QApi.AddCycleEvent(new(executionType, (Sim sim, CycleEventExecutionType executio
 AtomRendererDelegate @delegate;
 QApi.AddCustomAtomRenderer(@delegate);
 
-// Adds a component to Atoms create with the provided atomType.
+// Adds a component to Atoms created with the provided atomType.
 // Note that this doesn't include the case when the atomType of
-// the atom gets replaced with a different one.
+// the Atom gets replaced with a different one.
 QApi.AddComponentToAtom("om:salt", (Atom created) => new MyComponent());
 
 // Adds a component to an Atom whenever it's atomType gets replaced with the provided one.
@@ -69,7 +69,7 @@ QApi.AddComponentToBond(["om:prisma0", "om:prisma1", "om:prisma2"],
 // Adds a component to Parts create with the provided partType.
 QApi.AddComponentToPart("om:arm", (Part created) => new MyComponent());
 
-// Adds a component to PartSimState create for a Part  with the provided partType.
-// Note that sim might be null. ( Ff an empty Simulation is used to construct the SimState. )
+// Adds a component to PartSimStates create for a Parts with the provided partType.
+// Note that sim might be null. ( If an empty Simulation is used to construct the SimState. )
 QApi.AddComponentToSimState("om:arm", (PartSimState simState, Part part, Sim? sim) => new MyComponent());
 ```

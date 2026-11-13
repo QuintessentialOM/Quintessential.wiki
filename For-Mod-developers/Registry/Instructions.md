@@ -4,31 +4,28 @@
 ```c#
 MyModClass.Instance.AddInstructionType(InstructionType type, string id);
 
-// Add a collection of Instructions to the selection tray.
+// Add a collection of Instructions to the program panel.
 // Instructions should be added to the 'tray' to
 // be in as rectengular of a formation as possible.
+// If canRelocateis
 QApi.AddInstructionTray(
     Dictionary<InstructionPosition, InstructionType> tray,
     bool canRelocate
 );
 
-// Add a single instruction to the selection tray,
+// Add a single instruction to the program panel,
 // without placement constraints.
-QApi.AddInstructionTray(
-    Dictionary<InstructionPosition, InstructionType> tray,
-    bool canRelocate
-);
+QApi.AddInstructionTray(InstructionType instruction);
 
 // You can add a PuzzlePermission to be able to toggle
-// your part for a specific puzzle in the editor.
+// your instruction for a specific puzzle in the editor.
 MyModClass.Instance.AddPuzzlePermission(string id);
 ```
 
 ## InstructionType fields
 
 ```c#
-
-// The tectures of the instruction icons.
+// The textures of the instruction icons.
 public Texture enabledTexture;
 public Texture disabledTexture;
 
@@ -38,7 +35,7 @@ public bool isPositiveChange;
 // Whether the instruction is counted to the Instructions metric.
 // Default value: 'true'
 public bool countsToHistogram;
-// Used by vanilla to decide if a instruction is of the give type.
+// Used by vanilla to decide if an instruction is of the give type.
 public bool isPeriodOverride;
 
 // The vanilla permission requirement for the instruction.
@@ -47,10 +44,9 @@ public PuzzlePermissions permissionCategory;
 
 // The custom permission requirement for the instruction.
 public Predicate<HashSet<Identifier>> CustomPermissionCheck;
-// Should be set to something something like:
+// Should be set to something like:
 CustomPermissionCheck = perms =>
     perms.Contains(MyModClass.Instance.GetIdentifier("id"));
-// for checking a custom permission.
 
 // The hotkey for this instruction.
 // IMPORTANT! Should not be set at instruction creation.
@@ -58,10 +54,10 @@ CustomPermissionCheck = perms =>
 public Keybinding Hotkey;
 
 // The following fields are set by Quint and shouldn't be set by your mod.
-// If you want to change them anyway do them after registering the
+// If you want to change them anyway, do them after registering the
 // InstructionType with the AddInstructionType method.
 
-// The Id of the AtomType, default value: 'mod_id:id'
+// The Id of the InstructionType, default value: 'mod_id:id'
 public Identifier Id;
 // The name of the instruction,
 // default value: 'Translate("mod_id.instructions.id")'
@@ -70,7 +66,7 @@ public LocString name;
 // default value: 'Translate("mod_id.instructions.id.description")'
 public LocString description;
 // A category for the instruction.
-// For modded instructions this should be set to:
+// For modded instructions this should be set to Custom.
 // default value: 'InstructionCategory.Custom'
 public InstructionCategory category;
 ```
@@ -80,7 +76,7 @@ public InstructionCategory category;
 To add a keybind you first have to add it to your mods settings:
 ```c#
 public class MyModSettings {
-    // This Keybind is set up with the default value of 'm'. 
+    // This Keybind is set up with the key 'm' by default. 
     [SettingsLabelKey("mod_id.settings.setting_id")]
 	public Keybinding InstructionKeybind = new(SDL.SDL_GetKeyName(SDL.SDLKey.SDLK_m));
 }
@@ -128,7 +124,6 @@ See [Components](Component) for an introduction to the system.
 ## Examples
 
 ```c#
-
 internal class MyModClass : QuintessentialMod, IDataMod {
     // misc. mod setup code.
 
@@ -153,7 +148,7 @@ internal class MyModClass : QuintessentialMod, IDataMod {
 }
 
 public class MyModSettings {
-    // This Keybind is set up with the default value of 'm'. 
+    // This Keybind is set up with the key 'm' by default.
     [SettingsLabelKey("mod_id.settings.setting_id")]
 	public Keybinding InstructionKeybind = new(SDL.SDL_GetKeyName(SDL.SDLKey.SDLK_m));
 }

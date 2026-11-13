@@ -3,14 +3,15 @@
 ## Registering
 ```c#
 // If isUnbondable is set to true,
-// then the bond is added to the vanilla unbonder.
+// the bond is added to the vanilla unbonder.
 MyModClass.Instance.AddBondType(BondType type, bool isUnbondable);
 ```
 
 ## BondType fields
 
 ```c#
-// Mandatory, the id of the bond.
+// Mandatory, the Id of the bond.
+// Should be set to 'mod_id:id'
 public readonly Identifier Id;
 
 // Mandatory, the textures of the bond.
@@ -19,7 +20,7 @@ public BondTexture bondTexture;
 // And unbond animation for this bond.
 public Texture[] unbondAnim;
 
-// Decides the reder order, lower renderPriority bonds render later.
+// Decides the reder order of BondTypes, lower renderPriority bonds render later.
 // Default value: '0'
 public readonly int renderPriority;
 
@@ -41,8 +42,8 @@ public HashSet<HexIndex> validDistances;
 public Texture texture;
 public Vector2 textureOffset;
 
-// The normal map of the bond Type, can be
-// Assets.textures.black for no normal map.
+// The normal map used for light reflections,
+// use Assets.textures.black for no normal map.
 public Texture normalMap;
 
 // The bonding animation of the BondType.

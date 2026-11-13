@@ -36,7 +36,7 @@ public bool isPrismatic;
 public PrismaticAtomTextures prismaticTextures;
 
 // The following fields are set by Quint and shouldn't be set by your mod.
-// If you want to change them anyway do them after registering the
+// If you want to change them anyway, do them after registering the
 // AtomType with the AddAtomType method.
 
 // The Id of the AtomType, default value: 'mod_id:id'
@@ -45,7 +45,7 @@ public Identifier Id;
 public LocString name;
 // The elemental name of the atom, default value: name formated with elemental prefix.
 public LocString elementalName;
-// The default name of the, default value: english version of name
+// The default name of the atom, default value: English version of name
 public string defaultName;
 // Internal byte based id, default value: 255
 public byte byteId;
@@ -90,11 +90,11 @@ You can add your own custom shader and atom rendering to an AtomType with the fo
 ```c#
 // Adds a custom atom renderer.
 // !!! Be avare that the provided Atom will be null when only the AtomType is rendered.
-// You can use this method to add custom AtomType shaders.
+// With this method you can use custom shaders.
 AtomRendererDelegate @delegate;
 QApi.AddCustomAtomRenderer(@delegate);
 ```
-Here you must filter the based on the AtomType provided in the delegate.
+Here you must filter based on the AtomType provided in the delegate.
 
 ## Related lang file fields.
 These are only default values and can be changed by setting the respective fields. 
@@ -114,8 +114,8 @@ See [Localization](Localization) for more on the lang file.
 
 Unique behaviour can be added to atoms with components.
 
-Atom components can react to many events that happen with the atom, and<br/>
-store data that changes based on this.<br/>
+Atom components can react to many events that happen with the atom, <br/>
+and store data that changes based on this.<br/>
 Alternatively they can store data that can be saved and loaded on an atom.
 
 See [Components](Component) for an introduction to the system.
