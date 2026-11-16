@@ -26,7 +26,7 @@
 > [!WARNING]
 > If Mutatum crashes on launch you don't have the .Net 10 sdk installed.<br/>
 > Install it from https://dotnet.microsoft.com/en-us/download.<br/>
-> Do not install the .Net 11 sdk you need the .Net 10 version
+> Do not install the .Net 11 sdk you need the .Net 10 version.<br/>
 > Be sure to pick the arm64/x86 version if you have an arm64/x86 machine! ( And not the x64 one. )<br/>
 
 6. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the modded/Mods folder in the *game folder*
@@ -85,7 +85,7 @@ See <https://github.com/fenhl/mod-om> for automated setup. Alternatively, follow
 > [!WARNING]
 > If Mutatum crashes on launch you don't have the .Net 10 sdk installed.<br/>
 > Install it from https://dotnet.microsoft.com/en-us/download.<br/>
-> Do not install the .Net 11 sdk you need the .Net 10 version
+> Do not install the .Net 11 sdk you need the .Net 10 version.<br/>
 > Be sure to pick the arm64/x86 version if you have an arm64/x86 machine! ( And not the x64 one. )<br/>
 
     The lower left corner of the start screen should say:
@@ -141,7 +141,7 @@ See <https://github.com/fenhl/mod-om> for automated setup. Alternatively, follow
 > [!WARNING]
 > If Mutatum crashes on launch you don't have the .Net 10 sdk installed.<br/>
 > Install it from https://dotnet.microsoft.com/en-us/download.<br/>
-> Do not install the .Net 11 sdk you need the .Net 10 version
+> Do not install the .Net 11 sdk you need the .Net 10 version.<br/>
 > Be sure to pick the arm64/x86 version if you have an arm64/x86 machine! ( And not the x64 one. )<br/>
 
     The lower left corner of the start screen should say:
