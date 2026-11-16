@@ -23,9 +23,15 @@
 
 4. Run `OpusMutatum.exe`
 
-5. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the modded/Mods folder in the *game folder*
+> [!WARNING]
+> If Mutatum crashes on launch you don't have the .Net 10 sdk installed.<br/>
+> Install it from https://dotnet.microsoft.com/en-us/download.<br/>
+> Do not install the .Net 11 sdk you need the .Net 10 version
+> Be sure to pick the arm64/x86 version if you have an arm64/x86 machine! ( And not the x64 one. )<br/>
 
-6. Once you run `OpusMutatum.exe` the next time, the game should start with mods
+6. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the modded/Mods folder in the *game folder*
+
+7. Once you run `OpusMutatum.exe` the next time, the game should start with mods
 
     The lower left corner of the start screen should say:
 >     Quintessential v0.8.0 (or later!)
@@ -76,6 +82,12 @@ See <https://github.com/fenhl/mod-om> for automated setup. Alternatively, follow
 12. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the `modded/Mods` folder in the *game folder*.
 13. In the game folder, run `./OpusMutatum`. This will launch the modded game.
 
+> [!WARNING]
+> If Mutatum crashes on launch you don't have the .Net 10 sdk installed.<br/>
+> Install it from https://dotnet.microsoft.com/en-us/download.<br/>
+> Do not install the .Net 11 sdk you need the .Net 10 version
+> Be sure to pick the arm64/x86 version if you have an arm64/x86 machine! ( And not the x64 one. )<br/>
+
     The lower left corner of the start screen should say:
 >     Quintessential v0.8.0 (or later!)
 >     3 mods loaded
@@ -125,6 +137,12 @@ See <https://github.com/fenhl/mod-om> for automated setup. Alternatively, follow
 9. Download [MutatumSetupKit.zip](https://github.com/QuintessentialOM/OpusMutatum/releases/latest) and copy the `.dll` files from its `modded` folder to the `modded` folder in the *game folder*.
 10. Download the latest version of [Quintessential](https://github.com/QuintessentialOM/Quintessential/releases/latest) (all 3 zip files) and add them to the `modded/Mods` folder in the *game folder*.
 11. In the game folder, run `./OpusMutatum`. This will launch the modded game.
+
+> [!WARNING]
+> If Mutatum crashes on launch you don't have the .Net 10 sdk installed.<br/>
+> Install it from https://dotnet.microsoft.com/en-us/download.<br/>
+> Do not install the .Net 11 sdk you need the .Net 10 version
+> Be sure to pick the arm64/x86 version if you have an arm64/x86 machine! ( And not the x64 one. )<br/>
 
     The lower left corner of the start screen should say:
 >     Quintessential v0.8.0 (or later!)
