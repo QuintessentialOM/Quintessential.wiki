@@ -47,7 +47,7 @@
 |[False Aether](https://github.com/ErikHaag/FalseAether)|Adds new versions of salt, cardinals, and animismus.|previous|
 |Fanolytics|Adds atoms that respect the symmetries of the Fano plane.|[previous](https://github.com/Oekshum/Fanolytics), [Community Edition](https://github.com/Oekshum/FanolyticsCE)|
 |Grab-Bag Glyphs|A mod that adds a smattering of miscellaneous glyphs |[Community Edition](https://github.com/CharlotteDaemon/Grab-Bag-Glyphs)
-|[Halving Metallurgy](https://github.com/ErikHaag/HalvingMetallurgy)|A mod that introduces the concept of half-promotions.|previous|
+|Halving Metallurgy|A mod that introduces the concept of half-promotions.|[previous](https://github.com/ErikHaag/HalvingMetallurgy/releases/tag/5.0.0), [Community Edition](https://github.com/ErikHaag/HalvingMetallurgy/releases/tag/6.0.0)|
 |[Impetallurgy](https://github.com/andytampan/Impetallurgy)|Added an alternate sets of organic metal, along with unique glyphs to handle both substance|previous|
 |[Libraic Elements](https://github.com/IAmBored141/LibraicElements)|A mod which adds Carbon, and explores the natures of Morality. Interfaces with False Aether if present.|previous|
 |Metal Quintessence|A mod that adds chromium, the metallic analog of Quintessence.|[previous](https://github.com/andytampan/MetalQuintessence), [Community Edition](https://github.com/andytampan/MetalQuintessence-CE) |
