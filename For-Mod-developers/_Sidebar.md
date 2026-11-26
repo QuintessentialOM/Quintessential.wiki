@@ -39,4 +39,16 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Parts](Parts)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Instructions](Instructions)<br>
 </details>
+<details>
+<summary>
+&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="Formats">Formats</a>
+</summary>
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Puzzle](Puzzle)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Campaign](Campaign)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Journal](Journal)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Document](Document)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Part](Part)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Molecule](Molecule)<br>
+</details>
 </details>
