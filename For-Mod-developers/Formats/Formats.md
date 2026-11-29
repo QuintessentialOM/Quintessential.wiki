@@ -142,7 +142,7 @@ Page header number.
 
 #Title
 
-#This here is some really important lore!
+#This is some really important lore here!
 ```
 
 ### Cutscene
