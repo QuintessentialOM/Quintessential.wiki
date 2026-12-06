@@ -29,7 +29,7 @@
 |---|---|---|
 |[A Neu Age](https://github.com/CharlotteDaemon/A-Neu-Age)|A campaign for the Neuvolics mod.|previous|
 |[A World At War, Prelude Journal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1512502104332173493)|Page 2 of Wartime Alchemy, a journal meant as a prelude to a bigger project.|previous|
-|Disjoint Alchemy|A (short) campaign focused on puzzles with disjoint reagents and products.|[previous](https://github.com/cloverpepsi/DisjointAlchemy/releases/tag/v1.3.3), [Community Edition](https://github.com/cloverpepsi/DisjointAlchemy/releases/latest)|
+|Disjoint Alchemy|A short (basically vanilla) campaign focused on puzzles with disjoint reagents and products.|[previous](https://github.com/cloverpepsi/DisjointAlchemy/releases/tag/v1.3.3), [Community Edition](https://github.com/cloverpepsi/DisjointAlchemy/releases/latest)|
 |[Extransmutations Journal](https://github.com/Iris-xii/ExtransmutationsJournal)|Small puzzle pack focused mostly on Extransmutations, along with a plethora of other supporting mods.|previous|
 |[Exploring Impetal (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1532682652786888826)|A small journal for impetal|previous|
 |[Investigation (Discord Link)](https://discord.com/channels/278707932089155584/1238621882652033094/1545560930325106809)|A very small journal involving True Animismus and Fluxismus|previous|
