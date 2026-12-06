@@ -2,7 +2,7 @@
 
 **Note:** A major update to modding infrastructure has just been released. There are now two versions of the game for modding:
 * **Previous** is a very old version of the game which was the first version to get modding support, doesn't have newer features like the _De Re Metallica_ expansion or [automatic leaderboard submissions](https://github.com/F43nd1r/zachtronics-leaderboard-bot/wiki/How-to-submit-from-within-the-game), but is what most mods are compatible with right now. Known as **previous** in Steam's “Game Versions & Betas” menu.
-* The **Community Edition** is up to date with the official release of the game and includes advanced features even without mods (e.g. zoom), but doesn't have many mods ported to it yet.
+* The **Community Edition** is up to date with the official release of the game and includes advanced features even without mods (e.g. zoom), but some mods are not ported to it yet.
 
 ### Library mods
 |Name|Description|Compatible with|
